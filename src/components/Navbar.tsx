@@ -16,6 +16,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Experience', href: '#experience' },
+    { name: 'Highlights', href: '#highlights' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -23,7 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
 
-      const sections = ['about', 'skills', 'projects', 'experience', 'contact'];
+      const sections = ['about', 'skills', 'projects', 'experience', 'highlights', 'contact'];
       const scrollPos = window.scrollY + 120;
 
       for (const section of sections) {
