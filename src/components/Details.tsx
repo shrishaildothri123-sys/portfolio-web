@@ -25,7 +25,7 @@ export const Details: React.FC = () => (
         </div>
         <div className="spotlight-card rounded-xl p-6 space-y-5">
           <h3 className="text-white text-lg font-semibold flex items-center gap-2"><BookOpen className="w-5 h-5 text-[#38bdf8]"/> Certifications & Courses</h3>
-          <p className="text-sm text-[#bdc8d1]">No certification details were included in the supplied resume. Verified course names, issuing platforms and years can be added when available.</p>
+          <p className="text-sm text-[#bdc8d1]">Certificate details will be added after the certificates are provided.</p>
           <div className="pt-4 border-t border-white/[0.08]">
             <h4 className="text-white text-sm font-semibold flex items-center gap-2 mb-3"><Heart className="w-4 h-4 text-[#38bdf8]"/> Areas of Interest</h4>
             <div className="flex flex-wrap gap-2">{AREAS_OF_INTEREST.map((item) => <span key={item} className="badge-chip px-2.5 py-1 rounded text-xs">{item}</span>)}</div>
