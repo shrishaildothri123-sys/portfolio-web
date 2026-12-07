@@ -35,227 +35,159 @@ export interface ExperienceItem {
 
 export const PERSONAL_INFO = {
   name: 'Shrishail Dothri',
-  title: 'AIML Student & Full-Stack Developer',
+  title: 'B.Tech CSE (Artificial Intelligence & Machine Learning) | Aspiring Software Developer',
   institution: 'REVA University',
-  degree: 'B.Tech in Computer Science & Engineering (AIML)',
+  degree: 'Bachelor of Technology – Computer Science and Engineering (Artificial Intelligence & Machine Learning)',
   location: 'Bengaluru, Karnataka, India',
-  email: 'shrishaildothri123@gmail.com',
-  tagline: 'Building intelligent web apps and scalable architectures.',
-  bio: 'Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at REVA University. Passionate about bridging neural systems with resilient full-stack web applications, distributed backend services, and clean developer tooling.',
-  status: 'Open to Software Engineering & AI/ML Opportunities',
-  github: 'https://github.com/shrishaildothri',
-  linkedin: 'https://linkedin.com/in/shrishaildothri',
+  email: '',
+  tagline: 'Interested in software development, full-stack development, machine learning and data science.',
+  bio: 'Motivated Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at REVA University. Possesses practical knowledge of Python, JavaScript, SQL and web technologies, with experience developing personal projects and exploring real-world software applications. Passionate about continuous learning and building innovative technology solutions.',
+  status: 'Aspiring Software Developer',
+  github: 'https://github.com/shrishaildothri123-sys',
+  linkedin: 'https://www.linkedin.com/in/shrishail-dothri-36b347384/',
+  vercel: 'https://vercel.com/shrishaildothri123-sys',
+  portfolio: 'https://portfolio-web-qszt-seven.vercel.app/',
+  fitforge: 'https://github.com/shrishaildothri123-sys/Fitforge2',
+  studyPeriod: '2025 – 2029',
 };
 
 export const PROJECTS: Project[] = [
   {
-    id: 'pet-mart',
-    title: 'PET-MART',
-    headline: 'Full-Stack Pet Care, Adoption & Supplies Ecosystem',
+    id: 'fitforge',
+    title: 'FitForge – Fitness & Bodybuilding Tracker',
+    headline: 'Fitness and bodybuilding tracking platform',
     category: 'Full-Stack',
-    description: 'An end-to-end digital marketplace connecting animal shelters, pet adopters, certified veterinary specialists, and pet care suppliers with real-time catalog search and booking.',
-    longDescription: 'PET-MART was engineered to solve fragmentation in pet adoption and veterinary care. Built with a decoupled MERN architecture, it features verified shelter onboarding, sub-150ms indexed pet search, real-time consultation appointment scheduling, and a secure checkout flow with transaction tracking.',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'JWT Auth', 'REST API'],
-    metrics: [
-      'Sub-150ms adoption filter query response time',
-      'Role-based access control for Adopters, Clinicians, & Shelters',
-      'Integrated medical history logging and vaccination reminders'
-    ],
-    architectureNotes: [
-      'Stateless JWT session authentication with HTTP-only cookie refresh rotation',
-      'MongoDB indexing on species, breed, geographic radius, and adoption readiness',
-      'Optimized client bundle with dynamic code splitting and lazy asset loading'
-    ],
-    demoUrl: '#',
-    githubUrl: 'https://github.com/shrishaildothri/pet-mart',
-    status: 'Production Ready',
-    featured: true
-  },
-  {
-    id: 'sahara',
-    title: 'SAHARA',
-    headline: 'AI-Driven Disaster Relief & Emergency Resource Coordination',
-    category: 'AI / ML',
-    description: 'A crisis logistics coordination platform aggregating real-time disaster alerts, predicting high-urgency medical supply demands, and routing rescue volunteers.',
-    longDescription: 'SAHARA bridges the information gap between emergency rescue teams and displaced citizens during regional emergencies. Leveraging lightweight predictive models and resilient offline-first data stores, it calculates localized shelter capacity and dispatches critical rations efficiently.',
-    tags: ['Python', 'FastAPI', 'React', 'Supabase', 'PostgreSQL', 'PyTorch', 'Leaflet Maps'],
-    metrics: [
-      'Prioritized urgency ranking for emergency supply distribution',
-      'Offline-first incident logging with background sync resumption',
-      'Live shelter bed telemetry and blood bank shortage notifications'
-    ],
-    architectureNotes: [
-      'FastAPI async backend paired with Supabase PostgreSQL Row Level Security',
-      'Transformer-based triage categorization parsing emergency SOS distress texts',
-      'Geo-spatial spatial queries using PostGIS for nearest triage center resolution'
-    ],
-    demoUrl: '#',
-    githubUrl: 'https://github.com/shrishaildothri/sahara-relief',
-    status: 'Production Ready',
-    featured: true
-  },
-  {
-    id: 'neuralsense',
-    title: 'NeuralVision Sentinel',
-    headline: 'Real-Time Edge Visual Inference & Defect Detection',
-    category: 'AI / ML',
-    description: 'Sub-second computer vision pipeline performing object localization and spatial anomaly detection with low-latency edge deployment.',
-    longDescription: 'Engineered as an automated defect detection system utilizing fine-tuned neural models. Capable of processing real-time video frames, isolating structural anomalies, and dispatching event webhooks to enterprise telemetry collectors.',
-    tags: ['Python', 'PyTorch', 'OpenCV', 'YOLOv8', 'FastAPI', 'Docker'],
-    metrics: [
-      '42 FPS sustained inference on edge compute accelerators',
-      '94.8% mAP on industrial surface inspection benchmark',
-      'Sub-12ms pipeline latency from camera buffer to detection bounding box'
-    ],
-    architectureNotes: [
-      'Optimized TensorRT model quantization (FP16/INT8) for edge deployment',
-      'Zero-copy frame sharing between camera capture threads and PyTorch worker pool',
-      'Asynchronous webhook emitter with backpressure mitigation'
-    ],
-    demoUrl: '#',
-    githubUrl: 'https://github.com/shrishaildothri/neural-vision-sentinel',
+    description: 'Developing a fitness and bodybuilding tracking platform. Planned features include personalized workout planning, an exercise library, workout logging and personal record tracking.',
+    longDescription: 'FitForge is a personal project focused on fitness and bodybuilding tracking. Its planned feature set includes personalized workout planning, an exercise library, workout logging, personal record tracking, calorie and macronutrient tracking, progress charts and transformation tracking.',
+    tags: [],
+    metrics: ['Personalized workout planning and exercise library', 'Workout logging and personal record tracking', 'Planned calorie, macronutrient, progress-chart and transformation tracking'],
+    architectureNotes: ['Project is in development; planned features are described as planned, not completed.'],
+    githubUrl: 'https://github.com/shrishaildothri123-sys/Fitforge2',
     status: 'Active Development',
     featured: true
   },
   {
-    id: 'nexuscore',
-    title: 'NexusCore Event Broker',
-    headline: 'High-Throughput Pub/Sub Telemetry & Streaming Mesh',
-    category: 'Systems',
-    description: 'Distributed WebSocket message broker and telemetry collector with distributed memory caching, rate limiting, and live observability metrics.',
-    longDescription: 'Designed for high-concurrency microservice architectures requiring sub-millisecond event relay. Features automatic socket reconnections, binary packet compression, and real-time health telemetry.',
-    tags: ['Node.js', 'TypeScript', 'Express', 'Redis', 'WebSockets', 'Docker'],
-    metrics: [
-      '50,000+ messages/sec sustained throughput in load testing',
-      'Automatic fallback from WebSockets to long-polling transport',
-      'Zero-downtime health checking and graceful degradation'
-    ],
-    architectureNotes: [
-      'Distributed Redis Pub/Sub cluster backplane enabling horizontal scaling',
-      'Token bucket algorithm for client connection rate-limiting',
-      'Structured logging with correlation IDs for distributed tracing'
-    ],
-    demoUrl: '#',
-    githubUrl: 'https://github.com/shrishaildothri/nexus-broker',
+    id: 'portfolio',
+    title: 'Personal Portfolio Website',
+    headline: 'Personal website for professional information and development work',
+    category: 'Full-Stack',
+    description: 'Developed and deployed a personal portfolio website using Vercel. It showcases technical skills, personal projects and professional information.',
+    longDescription: 'A personal portfolio website deployed using Vercel. It provides a centralized platform to present development work, technical interests and professional information.',
+    tags: ['Vercel'],
+    metrics: ['Developed and deployed using Vercel', 'Showcases technical skills, personal projects and professional information'],
+    architectureNotes: ['Live portfolio: https://portfolio-web-qszt-seven.vercel.app/'],
+    demoUrl: 'https://portfolio-web-qszt-seven.vercel.app/',
     status: 'Production Ready',
+    featured: true
+  },
+  {
+    id: 'ai-chatbot',
+    title: 'AI Chatbot',
+    headline: 'Personal project exploring AI-powered conversation',
+    category: 'AI / ML',
+    description: 'Personal project exploring AI-powered conversational interaction, focusing on chatbot functionality and improving user interaction.',
+    longDescription: 'A personal project exploring AI-powered conversational interaction. The resume does not specify the programming language, AI model/API or implemented feature set.',
+    tags: [],
+    metrics: ['Explores chatbot functionality', 'Focuses on improving user interaction'],
+    architectureNotes: ['Implementation details and model/API are not specified in the resume.'],
+    status: 'Prototype',
+    featured: true
+  },
+  {
+    id: 'student-performance',
+    title: 'Student Performance Predictor',
+    headline: 'Machine learning project concept for academic performance analysis',
+    category: 'AI / ML',
+    description: 'Machine learning project concept for analysing student-related data and predicting academic performance using relevant data patterns.',
+    longDescription: 'A machine learning project concept that aims to analyse student-related data and predict academic performance. The resume does not specify the dataset, algorithms or evaluation results.',
+    tags: [],
+    metrics: ['Analyses student-related data', 'Aims to predict academic performance using relevant data patterns'],
+    architectureNotes: ['Dataset, algorithms and evaluation results are not specified in the resume.'],
+    status: 'Prototype',
+    featured: true
+  },
+  {
+    id: 'ipl-ticket-booking',
+    title: 'IPL Ticket Booking Website',
+    headline: 'Web development project exploring an online booking interface',
+    category: 'Full-Stack',
+    description: 'Web development project focused on cricket match ticket booking, exploring user-friendly navigation and an online booking interface.',
+    longDescription: 'A web development project focused on cricket match ticket booking. The resume describes its focus as user-friendly navigation and an online booking interface; technologies and implemented features are not specified.',
+    tags: [],
+    metrics: ['Cricket match ticket-booking concept', 'Explores user-friendly navigation and an online booking interface'],
+    architectureNotes: ['Technology stack and implemented features are not specified in the resume.'],
+    status: 'Prototype',
     featured: false
   }
 ];
 
 export const SKILLS: Skill[] = [
-  // Languages
-  { name: 'Python', category: 'Languages', level: 'Advanced', context: 'Data Science, PyTorch, Scripting, FastAPI' },
-  { name: 'JavaScript', category: 'Languages', level: 'Advanced', context: 'ESNext, Asynchronous runtime, V8' },
-  { name: 'TypeScript', category: 'Languages', level: 'Intermediate', context: 'Type safety, generics, OOP' },
-  { name: 'SQL', category: 'Languages', level: 'Intermediate', context: 'Complex joins, indexing, query plans' },
-  { name: 'C++', category: 'Languages', level: 'Proficient', context: 'Data structures, algorithm optimization' },
-
-  // Frontend
-  { name: 'React', category: 'Frontend', level: 'Advanced', context: 'Custom hooks, state architectures, SPA' },
-  { name: 'Tailwind CSS', category: 'Frontend', level: 'Advanced', context: 'Design systems, fluid layouts, theme tokens' },
-  { name: 'HTML5 & CSS3', category: 'Frontend', level: 'Advanced', context: 'Semantic markup, flexbox, grid, animations' },
-  { name: 'Next.js', category: 'Frontend', level: 'Intermediate', context: 'Server/client components, API routing' },
-
-  // Backend & Database
-  { name: 'Node.js', category: 'Backend & Database', level: 'Advanced', context: 'Event loop, microservices, file streams' },
-  { name: 'Express', category: 'Backend & Database', level: 'Advanced', context: 'REST APIs, middleware, security headers' },
-  { name: 'MongoDB', category: 'Backend & Database', level: 'Intermediate', context: 'Document modeling, Mongoose aggregation' },
-  { name: 'MySQL', category: 'Backend & Database', level: 'Intermediate', context: 'Relational schemas, constraints, ACID' },
-  { name: 'Supabase', category: 'Backend & Database', level: 'Intermediate', context: 'PostgreSQL, Row Level Security, Auth' },
-  { name: 'REST APIs', category: 'Backend & Database', level: 'Advanced', context: 'Clean contracts, error formats, versioning' },
-
-  // AI / Machine Learning
-  { name: 'PyTorch', category: 'AI / Machine Learning', level: 'Intermediate', context: 'CNNs, transfer learning, model training' },
-  { name: 'TensorFlow / Keras', category: 'AI / Machine Learning', level: 'Proficient', context: 'Neural network modeling, preprocessing' },
-  { name: 'Computer Vision', category: 'AI / Machine Learning', level: 'Intermediate', context: 'OpenCV, YOLO, image segmentation' },
-  { name: 'NumPy & Pandas', category: 'AI / Machine Learning', level: 'Advanced', context: 'Data pipelines, matrix manipulation, EDA' },
-  { name: 'Scikit-Learn', category: 'AI / Machine Learning', level: 'Intermediate', context: 'Regression, classification, clustering' },
-
-  // DevOps & Tools
-  { name: 'Git & GitHub', category: 'DevOps & Tools', level: 'Advanced', context: 'Branching, PR reviews, CI workflows' },
-  { name: 'Docker', category: 'DevOps & Tools', level: 'Intermediate', context: 'Multi-stage builds, container isolation' },
-  { name: 'Postman', category: 'DevOps & Tools', level: 'Advanced', context: 'API verification, mock test suites' },
-  { name: 'Linux / Bash', category: 'DevOps & Tools', level: 'Intermediate', context: 'Shell scripting, server management' },
-  { name: 'VS Code', category: 'DevOps & Tools', level: 'Advanced', context: 'Debugging, extensions, profiling' }
+  { name: 'Python', category: 'Languages', level: 'Listed', context: 'Programming language' },
+  { name: 'JavaScript', category: 'Languages', level: 'Listed', context: 'Programming language' },
+  { name: 'C', category: 'Languages', level: 'Listed', context: 'Programming language' },
+  { name: 'HTML', category: 'Frontend', level: 'Listed', context: 'Web technology' },
+  { name: 'CSS', category: 'Frontend', level: 'Listed', context: 'Web technology' },
+  { name: 'React', category: 'Frontend', level: 'Listed', context: 'Web technology' },
+  { name: 'Vite', category: 'Frontend', level: 'Listed', context: 'Development tool' },
+  { name: 'SQL', category: 'Backend & Database', level: 'Listed', context: 'Database language' },
+  { name: 'Database Management Systems', category: 'Backend & Database', level: 'Listed', context: 'Core concept' },
+  { name: 'Machine Learning', category: 'AI / Machine Learning', level: 'Listed', context: 'Core concept' },
+  { name: 'Data Science', category: 'AI / Machine Learning', level: 'Listed', context: 'Area of knowledge' },
+  { name: 'Data Structures', category: 'AI / Machine Learning', level: 'Listed', context: 'Core concept' },
+  { name: 'Visual Studio Code', category: 'DevOps & Tools', level: 'Listed', context: 'Development environment' },
+  { name: 'Git', category: 'DevOps & Tools', level: 'Listed', context: 'Version control' },
+  { name: 'GitHub', category: 'DevOps & Tools', level: 'Listed', context: 'Code hosting and collaboration' },
+  { name: 'Vercel', category: 'DevOps & Tools', level: 'Listed', context: 'Deployment platform' }
 ];
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    id: 'exp-reva',
-    period: '2023 — 2027 (Expected)',
-    title: 'B.Tech in Computer Science & Engineering (AIML)',
+    id: 'reva-education',
+    period: '2025 – 2029',
+    title: 'B.Tech – Computer Science and Engineering (Artificial Intelligence & Machine Learning)',
     organization: 'REVA University',
-    location: 'Bengaluru, India',
+    location: 'Bengaluru, Karnataka, India',
     roleType: 'Education',
-    description: 'Pursuing comprehensive coursework in Artificial Intelligence, Machine Learning, Deep Neural Networks, Operating Systems, Database Management Systems, and Object-Oriented Software Design.',
-    achievements: [
-      'Maintained consistent high academic standing in core algorithmic disciplines',
-      'Active participant and problem-solver in departmental technical coding forums',
-      'Conducted specialized coursework projects in Computer Vision and Distributed Web Systems'
-    ],
-    technologies: ['Python', 'C++', 'Data Structures & Algorithms', 'Machine Learning', 'Linear Algebra']
-  },
-  {
-    id: 'exp-fullstack',
-    period: '2024 — 2025',
-    title: 'Full-Stack Developer & Technical Lead',
-    organization: 'PET-MART & SAHARA Initiatives',
-    location: 'Bengaluru, India',
-    roleType: 'Project Leadership',
-    description: 'Architected and implemented production-grade web systems from initial data schema design through reactive frontend implementation and deployment.',
-    achievements: [
-      'Built PET-MART adopting modular MERN architecture with verified provider pipelines',
-      'Designed SAHARA emergency triage system with real-time resource matching algorithms',
-      'Standardized clean code conventions, Git workflows, and component design patterns'
-    ],
-    technologies: ['React', 'Node.js', 'Express', 'Supabase', 'MongoDB', 'Tailwind CSS']
-  },
-  {
-    id: 'exp-hackathon',
-    period: '2024',
-    title: 'Hackathon Finalist & Lead Architect',
-    organization: 'Inter-Collegiate Innovation Sprint',
-    location: 'Bengaluru, India',
-    roleType: 'Hackathon',
-    description: 'Spearheaded a rapid 36-hour sprint delivering an AI-enabled crisis response prototype, pitching architectural viability and live demonstration to a panel of industry judges.',
-    achievements: [
-      'Integrated edge-friendly NLP text classifier for emergency SOS triage',
-      'Awarded top finalist ranking among 50+ collegiate engineering teams',
-      'Delivered fully functional responsive client and backend demo under intense time constraints'
-    ],
-    technologies: ['FastAPI', 'PyTorch', 'React', 'Leaflet', 'REST APIs']
-  },
-  {
-    id: 'exp-opensource',
-    period: '2023 — 2024',
-    title: 'Open Source Contributor & Systems Researcher',
-    organization: 'Independent Engineering Lab',
-    location: 'Bengaluru, India',
-    roleType: 'Open Source',
-    description: 'Authored technical repositories, built reusable developer utilities, and explored performance tuning in modern JavaScript engines and Python scientific runtimes.',
-    achievements: [
-      'Built 15+ focused engineering projects examining real-time state, WebSockets, and deep learning',
-      'Published open-source boilerplate templates used by collegiate peer developers',
-      'Authored in-depth technical documentation and clean architectural diagrams'
-    ],
-    technologies: ['Git', 'TypeScript', 'Docker', 'Linux', 'Python']
+    description: 'Pursuing a Bachelor of Technology in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning.',
+    achievements: ['Undergraduate degree in progress. Current CGPA was not provided in the resume.'],
+    technologies: ['Python', 'JavaScript', 'C', 'SQL', 'React', 'HTML', 'CSS']
   }
+];
+
+export const ACHIEVEMENTS = [
+  'Developed and maintained multiple personal software project repositories on GitHub.',
+  'Created and deployed a personal portfolio website using Vercel.',
+  'Built practical programming and development experience through hands-on projects.',
+  'Continuously developing knowledge in Python, JavaScript, SQL, machine learning and data science.'
+];
+
+export const CERTIFICATIONS = [
+  'No certification details were provided in the resume. Add verified course names, issuing platforms and completion years here.'
+];
+
+export const AREAS_OF_INTEREST = [
+  'Artificial Intelligence',
+  'Machine Learning',
+  'Full-Stack Development',
+  'Data Science',
+  'Software Development',
+  'Problem Solving'
 ];
 
 export const PHILOSOPHY = [
   {
-    title: 'Architectural Rigor',
-    summary: 'Prefer resilient simplicity over clever fragility. Decouple concerns, enforce strict data boundaries, and design systems that fail gracefully.',
+    title: 'Continuous Learning',
+    summary: 'Continuously developing technical knowledge through hands-on projects and learning.',
     icon: 'Layers'
   },
   {
-    title: 'Bridging AI to Reality',
-    summary: 'A neural model is only as valuable as its usability. I bridge complex inference engines with deterministic, responsive web interfaces.',
+    title: 'Building Practical Solutions',
+    summary: 'Exploring real-world software applications across software development, machine learning and data science.',
     icon: 'Cpu'
   },
   {
-    title: 'Performance as a Feature',
-    summary: 'Every millisecond of latency and extra kilobyte matters. I obsess over index tuning, bundle optimization, and lean computational footprints.',
+    title: 'Project-Based Development',
+    summary: 'Applying programming and development concepts through personal projects.',
     icon: 'Zap'
   }
 ];
