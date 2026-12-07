@@ -28,7 +28,7 @@ export const About: React.FC = () => {
               <h4 className="text-white font-semibold">{PERSONAL_INFO.degree}</h4>
               <div className="text-sm text-[#bdc8d1]">{PERSONAL_INFO.studyPeriod}</div>
               <div className="space-y-3"><h4 className="font-mono text-xs uppercase tracking-wider text-white">Professional Summary</h4>{highlights.map((item)=><p key={item} className="flex gap-2 text-sm text-[#bdc8d1]"><CheckCircle2 className="w-4 h-4 text-[#38bdf8] shrink-0"/>{item}</p>)}</div>
-              <p className="text-xs text-[#87929a] border-t border-white/[0.06] pt-4">Current CGPA: not provided in the resume.</p>
+              <p className="text-xs text-[#87929a] border-t border-white/[0.06] pt-4">Current CGPA: 8.3</p>
             </SpotlightCard>
           </div>
           <div className="lg:col-span-5 flex flex-col gap-4">
