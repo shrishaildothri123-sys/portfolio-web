@@ -10,7 +10,7 @@ export interface Project {
   architectureNotes: string[];
   demoUrl?: string;
   githubUrl?: string;
-  status: 'Production Ready' | 'Active Development' | 'Prototype';
+  status: 'Production Ready' | 'Active Development' | 'Prototype' | 'Planning Phase';
   featured: boolean;
 }
 
@@ -39,7 +39,7 @@ export const PERSONAL_INFO = {
   institution: 'REVA University',
   degree: 'Bachelor of Technology – Computer Science and Engineering (Artificial Intelligence & Machine Learning)',
   location: 'Bengaluru, Karnataka, India',
-  email: '',
+  email: '25010800693@reva.edu.in',
   tagline: 'Interested in software development, full-stack development, machine learning and data science.',
   bio: 'Motivated Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at REVA University. Possesses practical knowledge of Python, JavaScript, SQL and web technologies, with experience developing personal projects and exploring real-world software applications. Passionate about continuous learning and building innovative technology solutions.',
   status: 'Aspiring Software Developer',
@@ -118,6 +118,19 @@ export const PROJECTS: Project[] = [
     architectureNotes: ['Technology stack and implemented features are not specified in the resume.'],
     status: 'Prototype',
     featured: false
+  },
+  {
+    id: 'skillbridge-ai',
+    title: 'SkillBridge AI – Intelligent Career & Skill Gap Analyzer',
+    headline: 'AI-powered career development and personalized skill-gap analysis platform',
+    category: 'AI / ML',
+    description: 'Planning an AI-powered career development platform that evaluates students’ technical skills, compares them with industry-specific job requirements, identifies skill gaps and proposes personalized learning roadmaps.',
+    longDescription: 'SkillBridge AI is a proposed full-stack web application with AI integration, designed for college students and fresh graduates. The planned platform includes student profiles, career-role selection, skill-gap analysis, personalized learning roadmaps, learning-resource recommendations and progress tracking. Resume analysis and an AI career assistant are identified as future-scope features.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express.js', 'Python', 'FastAPI', 'Scikit-learn', 'Gemini API', 'PostgreSQL', 'Prisma', 'JWT', 'Vercel', 'Render', 'Neon'],
+    metrics: ['Compares existing student skills with career-role requirements', 'Identifies missing and improvable skills', 'Plans personalized learning roadmaps and progress tracking'],
+    architectureNotes: ['Frontend: React.js, TypeScript, Tailwind CSS and shadcn/ui', 'Backend: Node.js and Express.js; AI service: Python and FastAPI', 'AI/ML: Scikit-learn and Gemini API; Database: PostgreSQL with Prisma', 'Authentication: JWT and bcrypt; resume parsing planned with PyMuPDF', 'Deployment plan: Vercel frontend, Render backend and AI service, Neon database', 'Project status: planning and requirements definition, version 1.0'],
+    status: 'Planning Phase',
+    featured: true
   }
 ];
 
@@ -149,7 +162,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: 'Bengaluru, Karnataka, India',
     roleType: 'Education',
     description: 'Pursuing a Bachelor of Technology in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning.',
-    achievements: ['Undergraduate degree in progress. Current CGPA was not provided in the resume.'],
+    achievements: ['Undergraduate degree in progress. Current CGPA: 8.3.'],
     technologies: ['Python', 'JavaScript', 'C', 'SQL', 'React', 'HTML', 'CSS']
   }
 ];
@@ -162,7 +175,7 @@ export const ACHIEVEMENTS = [
 ];
 
 export const CERTIFICATIONS = [
-  'No certification details were provided in the resume. Add verified course names, issuing platforms and completion years here.'
+  'Certification details will be added when the certificates are provided.'
 ];
 
 export const AREAS_OF_INTEREST = [
