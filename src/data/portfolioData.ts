@@ -10,6 +10,8 @@ export interface Project {
   architectureNotes: string[];
   demoUrl?: string;
   githubUrl?: string;
+  imageUrl?: string;
+  secondaryImageUrl?: string;
   status: 'Production Ready' | 'Active Development' | 'Prototype';
   featured: boolean;
 }
@@ -48,6 +50,33 @@ export const PERSONAL_INFO = {
 };
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'smart-campus',
+    title: 'Smart Campus Analytics',
+    headline: 'Full-Stack Web Development · IoT · Academic Analytics',
+    category: 'Full-Stack',
+    description: 'An intelligent campus analytics platform combining academic performance, IoT RFID attendance, LMS engagement, and early-warning student monitoring through interactive dashboards.',
+    longDescription: 'Smart Campus Analytics provides an integrated view of student academic performance and physical campus activity. The dashboard combines CGPA, CIE, attendance, LMS engagement, campus zone occupancy, and mentor intervention workflows in a responsive analytics experience.',
+    tags: ['HTML5', 'Tailwind CSS', 'JavaScript', 'Chart.js', 'Node.js', 'Express.js', 'Supabase', 'PostgreSQL'],
+    metrics: [
+      'Live KPI monitoring for cohort size, attendance, CGPA, occupancy, and risk alerts',
+      'Interactive RFID attendance, LMS engagement, and department performance visualizations',
+      'Student directory with search, department, semester, mentor, and risk-level filtering',
+      'Backend REST endpoints supporting student management, RFID simulation, and mentor alerts'
+    ],
+    architectureNotes: [
+      'Node.js and Express.js REST endpoints, including POST /api/students and POST /api/students/:usn/alert',
+      'Supabase and PostgreSQL support student records, zone occupancy, and RFID check-in data; scan simulation uses a Supabase RPC function',
+      'Chart.js dashboards for weekly attendance, LMS engagement, and department comparisons',
+      'CSV export generated from the currently filtered and searched student directory'
+    ],
+    demoUrl: 'https://smart-campus-analytics-seven.vercel.app',
+    githubUrl: 'https://github.com/shrishaildothri123-sys/smart-campus-analytics',
+    imageUrl: '/assets/smart-campus/dashboard-overview.png',
+    secondaryImageUrl: '/assets/smart-campus/student-directory.png',
+    status: 'Production Ready',
+    featured: true
+  },
   {
     id: 'pet-mart',
     title: 'PET-MART',

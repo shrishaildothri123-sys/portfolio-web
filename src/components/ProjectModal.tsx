@@ -1,6 +1,7 @@
 import React from 'react';
 import { X, ExternalLink, Github, CheckCircle2, Layers, Cpu, Server, Terminal } from 'lucide-react';
 import { Project } from '../data/portfolioData';
+import { ProjectScreenshot } from './ProjectScreenshot';
 
 interface ProjectModalProps {
   project: Project | null;
@@ -54,6 +55,23 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           <p className="text-sm text-[#bdc8d1] leading-relaxed">
             {project.longDescription}
           </p>
+
+          {(project.imageUrl || project.secondaryImageUrl) && (
+            <div className="grid grid-cols-1 gap-3">
+              {project.imageUrl && (
+                <ProjectScreenshot
+                  src={project.imageUrl}
+                  alt={`${project.title} dashboard overview`}
+                />
+              )}
+              {project.secondaryImageUrl && (
+                <ProjectScreenshot
+                  src={project.secondaryImageUrl}
+                  alt={`${project.title} student directory and RFID logs`}
+                />
+              )}
+            </div>
+          )}
 
           {/* Key Metrics / Highlights */}
           <div className="p-4 rounded-lg bg-[#070a10] border border-white/[0.08] space-y-3">
@@ -112,11 +130,23 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
 
           <div className="flex items-center gap-3">
+            {project.demoUrl && project.demoUrl !== '#' && (
+              <a
+                href={project.demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary-gradient px-4 py-2 rounded-lg text-xs flex items-center gap-2"
+              >
+                <ExternalLink className="w-4 h-4" />
+                <span>View Live Project</span>
+              </a>
+            )}
+
             {project.githubUrl && (
               <a
                 href={project.githubUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="btn-secondary-outline px-4 py-2 rounded-lg text-xs font-mono flex items-center gap-2"
               >
                 <Github className="w-4 h-4 text-[#38bdf8]" />

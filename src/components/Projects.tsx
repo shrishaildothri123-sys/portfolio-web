@@ -3,6 +3,7 @@ import { ArrowUpRight, Github, ExternalLink, Sparkles, Layers, Cpu, Server, Chec
 import { PROJECTS, Project } from '../data/portfolioData';
 import { SpotlightCard } from './SpotlightCard';
 import { ProjectModal } from './ProjectModal';
+import { ProjectScreenshot } from './ProjectScreenshot';
 
 export const Projects: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -84,6 +85,13 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
+                  {project.imageUrl && (
+                    <ProjectScreenshot
+                      src={project.imageUrl}
+                      alt={`${project.title} dashboard preview`}
+                    />
+                  )}
+
                   {/* Project Title & Headline */}
                   <div>
                     <h3 className="text-2xl font-bold text-white tracking-tight group-hover:text-[#38bdf8] transition-colors flex items-center justify-between">
@@ -143,11 +151,22 @@ export const Projects: React.FC = () => {
                   </button>
 
                   <div className="flex items-center gap-2">
+                    {project.demoUrl && project.demoUrl !== '#' && (
+                      <a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-lg bg-[#070a10] border border-white/[0.08] text-[#bdc8d1] hover:text-white hover:border-[#38bdf8]/40 transition-colors"
+                        title="View Live Project"
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                      </a>
+                    )}
                     {project.githubUrl && (
                       <a
                         href={project.githubUrl}
                         target="_blank"
-                        rel="noreferrer"
+                        rel="noopener noreferrer"
                         className="p-2 rounded-lg bg-[#070a10] border border-white/[0.08] text-[#bdc8d1] hover:text-white hover:border-[#38bdf8]/40 transition-colors"
                         title="GitHub Repository"
                       >
