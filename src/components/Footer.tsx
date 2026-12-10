@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Mail, ArrowUp, Terminal, Heart } from 'lucide-react';
+import { Github, Linkedin, ArrowUp, Terminal, ExternalLink } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 export const Footer: React.FC = () => {
@@ -46,6 +46,15 @@ export const Footer: React.FC = () => {
               aria-label="LinkedIn Profile"
             >
               <Linkedin className="w-4 h-4" />
+            </a>
+            <a
+              href={PERSONAL_INFO.vercel}
+              target="_blank"
+              rel="noreferrer"
+              className="p-2.5 rounded-lg bg-[#0f172a] border border-white/[0.08] text-[#bdc8d1] hover:text-white hover:border-[#38bdf8]/40 transition-colors"
+              aria-label="Vercel Profile"
+            >
+              <ExternalLink className="w-4 h-4" />
             </a>
 
             <a
